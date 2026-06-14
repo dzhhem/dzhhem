@@ -1,0 +1,21 @@
+# Editor
+.vscode/
+.idea/
+.DS_Store
+.cache/
+
+# Ignore AI-generated content
+.claude
+.gemini
+
+# Formatter
+.prettierrc
+
+# Draft content
+draft*
+
+# Scripts
+codebase-dump.sh
+
+# Dumps
+dumps/
